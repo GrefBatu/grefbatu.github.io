@@ -30,6 +30,7 @@ h1,h2{line-height:1.15;text-wrap:balance}
 .d{grid-column:1/-1;margin:0;align-self:start}
 .get{grid-column:1/-1;justify-self:start;background:#fff;color:#1d1320;font-weight:700;text-decoration:none;padding:11px 18px;border-radius:12px}
 .get:hover{background:#ffe08a}
+.soon{grid-column:1/-1;justify-self:start;border:2px solid #fff;font-weight:700;padding:9px 16px;border-radius:12px}
 .wide{grid-column:1/-1;display:grid;grid-template-columns:1.7fr 1fr}
 .wide .txt{align-content:center;grid-template-rows:auto auto auto}
 footer{border-top:1px solid var(--line);padding-top:40px;padding-bottom:40px}
